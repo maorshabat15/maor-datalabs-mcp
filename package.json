@@ -1,0 +1,46 @@
+{
+  "name": "maor-datalabs-mcp",
+  "mcpName": "io.github.maorshabat15/maor-datalabs-mcp",
+  "version": "1.0.1",
+  "description": "MCP server for five public Apify Actors by Maor Data Labs: Shopify and WooCommerce catalogs, business leads, SaaS pricing and Shopify app vendors.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "maor-datalabs-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maorshabat15/maor-datalabs-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "apify",
+    "shopify",
+    "woocommerce",
+    "lead-generation",
+    "saas-pricing"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test --test-concurrency=1 test/*.test.mjs",
+    "scan": "node scripts/secret-scan.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}

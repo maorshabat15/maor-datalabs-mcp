@@ -1,0 +1,27 @@
+# Smithery configuration: how to start this stdio server and what it needs from the user.
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - apifyToken
+    properties:
+      apifyToken:
+        type: string
+        title: Apify API token
+        description: Your own token from https://console.apify.com/settings/integrations. It is sent only to api.apify.com.
+      maxChargeUsd:
+        type: number
+        title: Cost limit per call (USD)
+        description: The most one tool call may charge your Apify account.
+        default: 0.5
+        exclusiveMinimum: 0
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['dist/index.js'],
+      env: { APIFY_TOKEN: config.apifyToken, APIFY_MAX_CHARGE_USD: String(config.maxChargeUsd ?? 0.5) }
+    })
+  exampleConfig:
+    apifyToken: YOUR_APIFY_TOKEN
+    maxChargeUsd: 0.5

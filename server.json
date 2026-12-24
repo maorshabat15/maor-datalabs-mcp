@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.maorshabat15/maor-datalabs-mcp",
+  "title": "Maor Data Labs",
+  "description": "Shopify and WooCommerce catalogs, business leads, SaaS pricing and app vendors via Apify.",
+  "version": "1.0.1",
+  "repository": { "url": "https://github.com/maorshabat15/maor-datalabs-mcp", "source": "github" },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "maor-datalabs-mcp",
+      "version": "1.0.1",
+      "runtimeHint": "npx",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        { "name": "APIFY_TOKEN", "description": "Your own Apify API token. It is sent only to api.apify.com.", "isRequired": true, "isSecret": true, "format": "string" },
+        { "name": "APIFY_MAX_CHARGE_USD", "description": "The most one tool call may charge your Apify account, in USD.", "isRequired": false, "format": "number", "default": "0.5" }
+      ]
+    }
+  ]
+}
