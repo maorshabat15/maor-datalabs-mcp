@@ -17,16 +17,26 @@
   "engines": {
     "node": ">=20"
   },
+  "homepage": "https://github.com/maorshabat15/maor-datalabs-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/maorshabat15/maor-datalabs-mcp/issues"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/maorshabat15/maor-datalabs-mcp.git"
   },
   "keywords": [
     "mcp",
+    "mcp-server",
     "model-context-protocol",
+    "claude",
+    "claude-desktop",
+    "cursor",
     "apify",
     "shopify",
     "woocommerce",
+    "ecommerce",
+    "b2b-leads",
     "lead-generation",
     "saas-pricing"
   ],

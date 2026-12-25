@@ -56,6 +56,8 @@ On Windows, if `npx` does not start, use `"command": "cmd"` with `"args": ["/c",
 
 Prices were checked on 24 December 2026. The Actor's page on Apify always has the current price. Apify bills your account, not this server.
 
+See real rows before you spend anything: [data samples](https://maorshabat15.github.io/samples/).
+
 ## Cost control
 
 - Each call asks for 20 results unless you say otherwise (`saas_pricing` returns one result per page).
